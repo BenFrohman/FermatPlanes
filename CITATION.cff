@@ -13,3 +13,7 @@ repository-code: "https://github.com/BenFrohman/FermatPlanes"
 license: Apache-2.0
 date-released: "2026-11-04"
 version: "1.1.0"
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.23652977
+    description: 'Zenodo concept DOI (all versions): FermatPlanes: Easy-Arrow Linear Planes, Four-Factor Algebraic Identities, and Coefficient Span on Fermat Fourfolds in Lean 4'

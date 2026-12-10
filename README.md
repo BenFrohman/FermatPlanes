@@ -6,6 +6,17 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23652978.svg)](https://doi.org/10.5281/zenodo.23652978) [![License: Apache-2.0](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
 
+## Current official CI kernel certificate
+
+[certificates/kernel-certificate-run47098461610-a1c19bf7/](certificates/kernel-certificate-run47098461610-a1c19bf7/) holds the unmodified CI artifact from [run 47098461610](https://github.com/BenFrohman/FermatPlanes/actions/runs/47098461610) on commit `a1c19bf7` (main), whose Lean sources match this branch. Quoted from its files:
+- `lean-toolchain: leanprover/lean4:v4.22.0`
+- `Build completed successfully.`
+- `RESULT: 0 hits`
+- `AUDIT PASS: 30 theorems in 7 modules depend only on propext, Classical.choice, Quot.sound (or on no axioms)`
+- `RESULT: 7 of 7 modules replayed through the kernel, 0 failures`
+
+The earlier certificate files in `certificates/` (run 41794842261, run 43954433615) are kept unchanged as history.
+
 ## Kernel certificate
 
 [certificates/CERTIFICATE.md](certificates/CERTIFICATE.md): commit `eb8be76`, `leanprover/lean4:v4.22.0`. `lake build` passes; the sorry/axiom scan finds 0 hits; **30 theorems depend only on `propext`, `Classical.choice`, `Quot.sound`**; 7 of 7 modules replayed through the kernel, 0 failures ([CI run](https://github.com/BenFrohman/FermatPlanes/actions/runs/43938046178)).
